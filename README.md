@@ -9,7 +9,7 @@ La aplicación tiene un menú de backend que elige qué interfaz gráfica abrir:
 Arranca con python main.py. Las ventanas abren maximizadas y no se pueden redimensionar arrastrando el borde. El botón **Escalar ventana** vuelve a maximizar y reajusta el visor; **Dashboard** muestra u oculta el panel lateral. Al pulsar **Salir al menú** o cerrar la ventana, la interfaz se cierra y el menú vuelve a aparecer.
 
 
-#Versiones
+# Versiones
 ## VA_v1
 Integración de reconocimiento de objetos por YOLO, desarrollo de primeras pruebas y test, comprensión de la libreria YOLO
 
