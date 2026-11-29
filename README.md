@@ -28,8 +28,8 @@ Mejora de la interfaz, conteo d ecascos, perosnas, estilizar, corregir errores d
 
 ## VA_v6 (WIP) 
 Se integrará la libreria MediaPipe para el reconocimiento de articulaciones de las personas tal que podamos "trackear" sus posiciones y movimientos.
-Esto para realizar análisis de agronometría y corregir movimientos perjudiciales para los trabajadores en la actividad especifica de levantamiento de una caja
-Así como la integración de un código QR que identifique como la caja que el operador levantará 
+Esto para realizar análisis de ergonometria y corregir movimientos perjudiciales para los trabajadores en la actividad especifica de levantamiento de una caja
+### Va_V6.5 (futura) Incluye y finaliza la integración de un código QR que identifique como la caja que el operador levantará 
 
 ## VA_v7 (futura)
 Integración del reconocimiento de pallets, posiciones y orden para el momento de realización de descarga de equipo. 
