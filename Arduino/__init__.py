@@ -1,0 +1,1 @@
+"""Comunicación serial con Arduino."""

@@ -1,0 +1,6 @@
+ultralytics
+opencv-python
+pyserial
+Pillow
+openpyxl
+mediapipe==0.10.35

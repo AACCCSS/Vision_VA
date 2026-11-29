@@ -1,0 +1,1227 @@
+video | 09:11:13 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:15 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:17 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:19 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:22 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:24 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:26 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:28 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:31 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:33 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+video | 09:11:35 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+video | 09:11:37 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+video | 09:11:39 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:39 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+video | 09:11:39 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+video | 09:11:42 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+video | 09:11:42 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:44 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:44 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:44 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+video | 09:11:44 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:46 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:46 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+video | 09:11:48 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:48 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+video | 09:11:51 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+video | 09:11:51 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:51 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:53 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+video | 09:11:53 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+video | 09:11:53 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:42:17 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:42:17 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:42:22 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:42:24 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:42:26 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:42:28 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:31 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:31 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:42:31 - Persona 3 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:42:33 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:33 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:42:35 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:35 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:42:37 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:37 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:42:39 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:39 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:42 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:42 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:42:44 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:42:44 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:42:46 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:46 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:49 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:49 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:49 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:51 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:51 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:51 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:53 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:42:53 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:53 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:42:55 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:42:55 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:42:55 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:58 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:42:58 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:42:58 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:00 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:43:00 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:00 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:02 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:02 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:43:02 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:04 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:04 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:04 - Persona 3 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:43:06 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:06 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:43:06 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:08 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:08 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:08 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:10 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:10 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:13 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:13 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:17 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:17 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:20 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:20 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:22 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:22 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:25 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:27 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:27 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:27 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:29 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:29 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:29 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:33 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:33 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:35 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:40 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:40 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:40 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:42 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:42 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:42 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:44 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:44 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:44 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:46 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:48 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:48 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:51 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:51 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:43:51 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:53 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:53 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:53 - Persona 3 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:43:53 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:55 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:55 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:43:55 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:57 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:57 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:43:57 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:59 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:59 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:43:59 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:02 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:02 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:44:02 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:04 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:04 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:04 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:06 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:06 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:06 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:08 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:08 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:08 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:10 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:44:10 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:10 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:10 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:12 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:44:12 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:12 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:14 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:14 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:44:14 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:17 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:44:17 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:17 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:19 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:19 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:19 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:21 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:21 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:21 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:23 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:23 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:23 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:23 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:25 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:25 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:25 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:27 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:27 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:29 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:29 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:29 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:31 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:31 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:33 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:33 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:35 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:35 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:37 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:37 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:37 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:40 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:40 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:40 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:42 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:42 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:42 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:44 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:44 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:46 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:46 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:46 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:48 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:48 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:48 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:50 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:50 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:50 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:50 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:50 - Persona 5 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:52 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:52 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:52 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:52 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:54 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:54 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:54 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:54 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:57 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:57 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:57 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:57 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:59 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:44:59 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:59 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:44:59 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:01 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:01 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:01 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:01 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:03 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:03 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:03 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:03 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:05 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:05 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:05 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:05 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:07 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:07 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:07 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:07 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:09 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:09 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:09 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:09 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:11 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:11 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:11 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:13 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:13 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:13 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:13 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:15 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:15 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:15 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:15 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:17 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:17 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:17 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:17 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:19 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:19 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:19 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:19 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:21 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:21 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:21 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:24 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:24 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:24 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:25 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:25 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:25 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:28 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:28 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:28 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:30 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:45:30 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:30 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:32 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:32 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:32 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:34 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:34 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:34 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:34 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:37 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:37 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:37 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:37 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:39 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:39 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:39 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:39 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:41 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:41 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:41 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:41 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:43 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:43 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:43 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:43 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:45 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:45 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:45 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:45 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:47 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:47 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:47 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:47 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:49 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:49 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:49 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:51 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:51 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:51 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:53 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:53 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:53 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:53 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:56 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:56 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:56 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:56 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:59 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:59 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:45:59 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:45:59 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:01 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:01 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:01 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:01 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:03 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:03 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:03 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:03 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:05 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:05 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:05 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:08 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:08 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:46:08 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:10 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:10 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:10 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:12 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:12 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:12 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:14 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:14 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:14 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:16 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:16 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:46:16 - Persona 3 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:46:18 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:18 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:46:18 - Persona 3 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:46:20 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:20 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:46:20 - Persona 3 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:46:22 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:22 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:46:22 - Persona 3 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:46:25 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:25 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:25 - Persona 3 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:46:27 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:27 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:27 - Persona 3 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:46:29 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:29 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:29 - Persona 3 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:46:29 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:31 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:31 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:31 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:33 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:33 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:33 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:35 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:35 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:35 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:37 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:37 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:37 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:37 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:39 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:39 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:39 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:39 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:41 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:41 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:41 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:41 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:43 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:43 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:43 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:46 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:46 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:48 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:48 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:50 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:50 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:52 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:52 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:54 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:54 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:56 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:56 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:46:58 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:46:58 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:00 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:00 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:00 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:02 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:02 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:05 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:05 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:05 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:07 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:07 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:07 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:09 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:09 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:09 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:11 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:11 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:11 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:13 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:13 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:13 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:15 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:15 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:15 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:18 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:18 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:18 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:20 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:20 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:20 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:20 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:22 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:22 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:22 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:22 - Persona 4 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:24 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:24 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:24 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:26 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:26 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:26 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:28 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:28 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:28 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:28 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:30 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:30 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:30 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:32 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:32 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:47:32 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:34 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:34 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:34 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:37 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:47:37 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:37 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:39 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:39 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:47:39 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:41 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:41 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:41 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:43 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:43 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:43 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:45 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:47:45 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:45 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:47 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:47 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:47 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:49 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:49 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:49 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:51 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:51 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:47:51 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:53 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:53 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:53 - Persona 3 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:47:55 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:55 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:55 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:57 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:57 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:47:57 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:00 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:00 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:00 - Persona 3 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:48:02 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:02 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:02 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:04 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:04 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:04 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:06 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:06 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:06 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:08 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:08 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:08 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:11 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:11 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:11 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:13 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:13 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:13 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:15 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:15 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:15 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:17 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:17 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:48:17 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:17 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:19 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:19 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:19 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:19 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:22 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:22 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:22 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:24 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:24 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:48:24 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:26 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:48:26 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:26 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:28 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:28 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:48:28 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:30 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:30 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:48:30 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:32 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:32 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:32 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:35 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:35 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:48:35 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:37 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:37 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:48:37 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:39 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:48:39 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:39 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:41 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:48:41 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:41 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:43 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:43 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:43 - Persona 3 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:48:45 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:45 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:45 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:47 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:47 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:47 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:50 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:50 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:50 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:52 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:52 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:52 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:54 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:54 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:56 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:48:56 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:58 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:58 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:48:58 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:00 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:00 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:00 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:02 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:02 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:02 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:04 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:04 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:04 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:07 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:07 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:09 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:09 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:11 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:13 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:13 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:15 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:15 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:15 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:18 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:18 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:18 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:20 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:20 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:49:22 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:22 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:24 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:24 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:26 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:26 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:26 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:28 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:28 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:28 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:31 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:31 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:49:33 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:49:33 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:35 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:49:35 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:37 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:49:37 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:39 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:49:39 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:42 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:42 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:49:42 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:42 - Persona 4 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:44 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:44 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:49:44 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:46 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:46 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:46 - Persona 3 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:49:48 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:48 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:49:48 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:50 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:50 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:49:50 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:53 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:53 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:49:53 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:55 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:55 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:49:55 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:49:57 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:57 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:49:57 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:49:59 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:01 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:01 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:03 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:03 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:05 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:05 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:07 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:07 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:10 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:10 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:12 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:12 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:14 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:14 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:16 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:16 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:16 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:18 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:18 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:20 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:20 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:23 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:50:23 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:25 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:50:25 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:27 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:27 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:29 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:29 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:31 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:31 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:33 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:33 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:33 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:36 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:36 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:38 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:38 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:38 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:40 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:40 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:40 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:42 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:42 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:44 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:44 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:46 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:46 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:48 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:48 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:51 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:51 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:53 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:50:53 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:55 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:55 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:50:57 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:57 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:50:59 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:59 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:50:59 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:51:01 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:51:01 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:51:01 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:51:03 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:51:03 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:03 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:51:06 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:51:06 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:51:08 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:51:10 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:51:12 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:14 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:51:17 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:51:19 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:51:19 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:51:21 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:21 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:51:23 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:51:23 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:25 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:25 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:51:27 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:27 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:51:30 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:30 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:51:32 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:51:32 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:34 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:34 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:51:36 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:36 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:51:38 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:40 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:51:43 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:43 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:51:45 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:47 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:49 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:51 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:53 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:51:53 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:51:55 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:51:55 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:51:57 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:00 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:00 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:02 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:02 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:04 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:04 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:06 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:06 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:09 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:09 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:11 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:11 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:13 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:13 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:15 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:15 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:17 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:17 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:20 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:20 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:22 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:22 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:24 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:24 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:26 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:26 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:28 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:28 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:28 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:31 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:31 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:31 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:33 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:33 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:33 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:35 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:35 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:35 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:37 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:37 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:37 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:39 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:39 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:39 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:41 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:41 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:41 - Persona 3 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:52:44 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:44 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:44 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:46 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:46 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:48 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:48 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:50 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:50 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:52 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:52 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:54 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:52:54 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:56 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:56 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:56 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:59 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:52:59 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:01 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:01 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:03 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:03 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:05 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:05 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:05 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:07 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:07 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:09 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:09 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:09 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:11 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:11 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:11 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:14 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:14 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:14 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:16 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:16 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:16 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:18 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:18 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:18 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:20 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:20 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:22 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:22 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:22 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:24 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:24 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:26 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:26 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:29 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:53:29 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:29 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:31 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:53:31 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:33 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:53:33 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:35 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:35 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:37 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:37 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:39 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:41 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:41 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:43 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:46 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:48 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:48 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:50 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:52 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:54 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:56 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:58 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:53:58 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:54:01 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:03 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:05 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:05 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:07 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:07 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:09 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:09 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:11 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:11 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:13 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:13 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:15 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:15 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:18 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:18 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:20 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:20 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:22 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:24 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:26 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:29 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:29 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:29 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:31 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:31 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:33 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:33 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:33 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:35 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:35 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:37 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:37 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:39 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:39 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:41 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:41 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:44 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:44 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:46 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:46 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:48 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:48 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:50 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:50 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:54:53 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:54:53 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:55 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:54:55 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:57 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:54:57 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:54:59 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:54:59 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:01 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:55:01 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:04 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:06 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:08 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:10 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:12 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:14 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:16 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:19 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:19 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:55:21 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:55:21 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:23 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:55:23 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:25 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:55:25 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:27 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:27 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:55:29 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:31 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:34 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:36 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:38 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:40 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:42 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:42 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:55:44 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:44 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:55:46 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:46 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:55:48 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:48 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:55:51 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:53 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:55 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:55:55 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:57 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:55:57 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:55:59 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:55:59 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:02 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:56:02 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:04 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:56:04 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:06 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:56:06 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:08 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:56:08 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:10 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:12 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:12 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:14 - Persona 1 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:56:14 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:17 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:19 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:21 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:23 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:25 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:27 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:29 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:31 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:31 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:33 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:33 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:36 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:36 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:38 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:38 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:40 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:40 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:42 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:42 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:44 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:44 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:44 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:46 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:46 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:48 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:48 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:50 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:50 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:53 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:53 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:55 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:55 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:57 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:57 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:56:59 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:56:59 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:01 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:57:01 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:03 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:57:03 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:06 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:57:08 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:57:08 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:10 - Persona 1 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:57:10 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:12 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:12 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:57:14 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:14 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:57:17 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:17 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:57:19 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:19 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:57:21 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:21 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:57:21 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:23 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:23 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:23 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:25 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:25 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:25 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:27 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:27 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:30 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:30 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:32 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:32 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:34 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:34 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:36 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:36 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:38 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:38 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:40 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:40 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:42 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:42 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:42 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:45 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:45 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:45 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:47 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:47 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:47 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:49 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:49 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:49 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:51 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:51 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:51 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:53 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:53 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:55 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:55 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:57:58 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:57:58 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:00 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:00 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:00 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:02 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:02 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:04 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:04 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:06 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:06 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:09 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:09 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:11 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:11 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:11 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:13 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:13 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:15 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:15 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:17 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:17 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:17 - Persona 3 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:20 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:20 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:20 - Persona 3 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:22 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:22 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:22 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:24 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:24 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:24 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:26 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:26 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:26 - Persona 3 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:28 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:28 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:30 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:33 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:35 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:35 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:37 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:37 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:39 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:39 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:41 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:41 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:43 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:43 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:45 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:45 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:48 - Persona 1 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:50 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:50 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:52 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:52 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:54 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:54 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:56 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:56 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:58:58 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:58:58 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:59:00 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:00 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:59:02 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:02 - Persona 2 Casco 1, chaleco 1 OK. Acción: Trabajando
+camara | 12:59:04 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:04 - Persona 2 Casco 1, chaleco 0. Acción: Trabajando
+camara | 12:59:06 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:06 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:09 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:09 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:59:11 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:13 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:15 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:15 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:59:17 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:17 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:19 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:19 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:21 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:21 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:23 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:23 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:25 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:25 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:59:28 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:28 - Persona 2 Casco 0, chaleco 1. Acción: Trabajando
+camara | 12:59:30 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:30 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:32 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:32 - Persona 2 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:34 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:38 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:43 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:45 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:47 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:50 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:52 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 12:59:54 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:18:25 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:18:27 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:18:30 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:18:32 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:18:34 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:18:36 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:18:38 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:18:40 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:18:42 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:03 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:06 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:08 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:10 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:12 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:14 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:17 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:19 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:21 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:23 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:25 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:27 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:29 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:32 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:34 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:36 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:38 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:40 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:42 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:44 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:46 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:49 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:51 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:53 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:55 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:57 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:20:59 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:03 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:05 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:07 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:09 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:16 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:18 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:24 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:28 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:30 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:33 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:35 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:37 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:39 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:41 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:43 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:45 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
+camara | 17:21:47 - Persona 1 Casco 0, chaleco 0. Acción: Trabajando
