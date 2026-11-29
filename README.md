@@ -6,8 +6,37 @@ La aplicación tiene un menú de backend que elige qué interfaz gráfica abrir:
 2. Evaluación de fotos.
 3. Evaluación de videos.
 4. Aprendizaje manual con fotos.
-
 Arranca con python main.py. Las ventanas abren maximizadas y no se pueden redimensionar arrastrando el borde. El botón **Escalar ventana** vuelve a maximizar y reajusta el visor; **Dashboard** muestra u oculta el panel lateral. Al pulsar **Salir al menú** o cerrar la ventana, la interfaz se cierra y el menú vuelve a aparecer.
+
+
+#Versiones
+## VA_v1
+Integración de reconocimiento de objetos por YOLO, desarrollo de primeras pruebas y test, comprensión de la libreria YOLO
+
+## VA_v2 
+Especificación de los objetos limites para reconocer - Personas, Cascos. Fallo en identificación de cascos de seguridad. 
+
+## VA_v3 
+Integración primera interfaz con dashboard mostrando el conteo de objetos y personas reconocidos.
+
+## VA_v4 
+Integración del modelo constructelligence/construction-site-safety-hazards para el reconocimiento de los cascos y chalecos (EPP). Modelo pre-entrenado en internet.
+Se implementan 3 interfaces para uso de Cámara, Videos e Imagenes como prueba por ausencia de EPP físico. Se realizarán pruebas usando archivos de galeria
+
+## VA_v5 
+Mejora de la interfaz, conteo d ecascos, perosnas, estilizar, corregir errores de apretura de archivos. 
+
+## VA_v6 (WIP) 
+Se integrará la libreria MediaPipe para el reconocimiento de articulaciones de las personas tal que podamos "trackear" sus posiciones y movimientos.
+Esto para realizar análisis de agronometría y corregir movimientos perjudiciales para los trabajadores en la actividad especifica de levantamiento de una caja
+Así como la integración de un código QR que identifique como la caja que el operador levantará 
+
+## VA_v7 (futura)
+Integración del reconocimiento de pallets, posiciones y orden para el momento de realización de descarga de equipo. 
+
+## VA_v8 (futura) 
+Espacio disponible para futuros cambios
+
 
 ## Arquitectura
 
